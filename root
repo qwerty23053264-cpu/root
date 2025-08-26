@@ -1,0 +1,3 @@
+v30.1 (2025.7.3)
+[Core] Fix bug in module mounting implementation
+[MagiskSU] Add ability to restrict Linux capabilities even if running as root (uid=0
